@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/banner.png" alt="BuildElite Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/buildelite/BuildElite/main/public/banner.png" alt="BuildElite Banner" width="100%" />
 </p>
 
 <p align="center">
