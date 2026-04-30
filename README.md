@@ -12,7 +12,7 @@
 <br />
 
 <p align="center">
-  <strong>🚀 We build your startup from idea to launch — website, app, AI tools & growth.</strong>
+  <strong>🚀 From Ideas to Startup - We Build it Right!</strong>
 </p>
 
 <p align="center">
